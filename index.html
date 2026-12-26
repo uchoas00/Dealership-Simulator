@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Car Dealership Simulator</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Car Dealership Simulator</h1></header>
+<p id="msg" role="status"></p>
+<form id="auth" hidden>
+ <input id="user" placeholder="Nome de usuário (só no cadastro)" pattern="[A-Za-z0-9_]{3,20}" autocomplete="username">
+ <input id="email" type="email" placeholder="E-mail" required autocomplete="email">
+ <input id="pass" type="password" placeholder="Senha (mínimo 8)" minlength="8" required autocomplete="current-password">
+ <button value="in">Entrar</button><button value="up" class="ghost">Criar conta</button>
+</form>
+<div id="game" hidden><nav></nav><main></main></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="script.js"></script>
+</body></html>
